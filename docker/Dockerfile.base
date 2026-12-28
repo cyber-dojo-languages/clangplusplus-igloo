@@ -1,4 +1,4 @@
-FROM ghcr.io/cyber-dojo-languages/clangplusplus:db32c68@sha256:7cf6203158d7cf4b1714401433b821603262c210ad8a7df7be54805dd3c3300c
+FROM ghcr.io/cyber-dojo-languages/clangplusplus:db32c68@sha256:0031722b2f814fefc7c5be57e1560dd076d7aac8e220d6d0c73c7877b6218074
 LABEL maintainer=byran@adgico.co.uk
 
 COPY install.sh .
